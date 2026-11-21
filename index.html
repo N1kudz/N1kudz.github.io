@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Farmest SMP — Minecraft-сервер с собственными механиками, сезонами и сообществом.">
+  <title>Farmest SMP — Главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">F</span><span>FARMEST<span class="brand-light"> SMP</span></span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="nav-link active" href="index.html">Главная</a>
+      <a class="nav-link" href="players.html">Игроки</a>
+      <a class="nav-link" href="seasons.html">Сезоны</a>
+      <a class="nav-link" href="mechanics.html">Механики</a>
+      <a class="discord-button" data-discord href="#">Наш Discord <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> MINECRAFT SURVIVAL • COMMUNITY</div>
+        <h1>Твой мир.<br><span>Твои правила.</span></h1>
+        <p class="hero-description">Farmest SMP — место, где обычное выживание превращается в историю игроков, союзов, легендарных предметов и неожиданных событий.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" data-discord href="#">Присоединиться к Discord <span>↗</span></a>
+          <a class="button button-ghost" href="seasons.html">Исследовать сезоны <span>→</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-icon">⌁</span> Собственное сообщество <i></i> Кастомные механики <i></i> Новые истории</div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-cube"><div class="cube-top"></div><div class="cube-front"></div><div class="cube-side"></div></div>
+        <div class="floating-tag tag-season"><span class="tag-dot"></span><div><small>ТЕКУЩИЙ СЕЗОН</small><b>Сезон II</b></div></div>
+        <div class="floating-tag tag-world"><span class="tag-symbol">✦</span><div><small>ИГРОВОЙ МИР</small><b>Без границ</b></div></div>
+      </div>
+    </section>
+
+    <section class="container warning-wrap reveal">
+      <div class="warning-icon">!</div>
+      <div><b>Важно: подключение через Radmin VPN</b><p>Для игры на сервере необходимо подключиться к сети Radmin VPN. Инструкции и актуальные данные для подключения можно получить в Discord.</p><p class="version-note"><b>Версия Minecraft:</b> 1.21.11 и выше.</p></div>
+      <span class="warning-label">ОБРАТИ ВНИМАНИЕ</span>
+    </section>
+
+    <section class="container section-block">
+      <div class="section-heading reveal"><div><div class="eyebrow">ПОЧЕМУ FARMEST</div><h2>Больше, чем <span>выживание</span></h2></div><p>У сервера свой характер, собственные правила и механики, которые делают каждый сезон непохожим на предыдущий.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="feature-icon">⚒</div><div class="card-kicker">01 / GAMEPLAY</div><h3>Кастомные механики</h3><p>Уникальные предметы, особые способности и система силы, меняющая привычный игровой процесс.</p><a href="mechanics.html" class="text-link">Изучить механики <span>→</span></a></article>
+        <article class="feature-card reveal"><div class="feature-icon">◈</div><div class="card-kicker">02 / COMMUNITY</div><h3>Свои игроки</h3><p>Знакомься с участниками сервера, узнавай их роли и историю на Farmest SMP.</p><a href="players.html" class="text-link">Список игроков <span>→</span></a></article>
+        <article class="feature-card reveal"><div class="feature-icon">⌛</div><div class="card-kicker">03 / HISTORY</div><h3>История сезонов</h3><p>Каждый сезон — отдельная глава. Архив завершённых миров и информация о текущем.</p><a href="seasons.html" class="text-link">Смотреть сезоны <span>→</span></a></article>
+      </div>
+    </section>
+
+    <section class="container season-banner reveal">
+      <div><div class="eyebrow">СЕЙЧАС НА СЕРВЕРЕ</div><h2>Сезон <span>II</span></h2><p>Новая глава Farmest SMP началась 7 ноября 2026 года.</p></div>
+      <a class="button button-primary" href="seasons.html">О сезоне <span>→</span></a>
+      <div class="banner-glow"></div>
+    </section>
+  </main>
+  <footer class="site-footer container"><a class="brand" href="index.html"><span class="brand-mark">F</span><span>FARMEST<span class="brand-light"> SMP</span></span></a><span>© <span id="year"></span> Farmest SMP. Сделано для своего мира.</span><a href="#" data-discord>Discord ↗</a></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
